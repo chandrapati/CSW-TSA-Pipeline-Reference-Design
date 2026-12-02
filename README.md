@@ -118,13 +118,14 @@ The snapshot above is the summary. The **[Compliance Report](CSW-TSA-Pipeline-Co
 
 Authoritative source(s) for **TSA Pipeline Security Directive**. Always validate control references, clause numbers, and versions against the current official text before customer use.
 
-- [TSA — Pipeline Security Directives](https://www.tsa.gov/for-industry/surface-transportation)
+- [TSA Security Directives and Emergency Amendments](https://www.tsa.gov/sd-and-ea) — authoritative index, including the current revision letter
+- [SD Pipeline-2021-02G and transmittal memo](https://www.tsa.gov/sites/default/files/signed_security_directive_pipeline-2021-02g_and_transmittal_memo_508c.pdf)
 - Cisco Secure Workload — [product documentation](https://www.cisco.com/c/en/us/support/security/secure-workload/series.html)
 
 ---
 
 ## Disclaimer
 
-This repository is for informational and planning purposes. It is **not** legal, regulatory, audit, or certification advice, and it is **not** a TSA Pipeline Security Directive attestation. Validate all control references against the current official TSA Pipeline Security Directive text ([official source](https://www.tsa.gov/for-industry/surface-transportation)), your environment, and your qualified assessor. Replace any bracketed fields before customer delivery.
+This repository is for informational and planning purposes. It is **not** legal, regulatory, audit, or certification advice, and it is **not** a TSA Pipeline Security Directive attestation. Validate all control references against the current official TSA Pipeline Security Directive text ([official source](https://www.tsa.gov/sd-and-ea)), your environment, and your qualified assessor. Replace any bracketed fields before customer delivery.
 
 *Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
